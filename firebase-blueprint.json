@@ -1,0 +1,566 @@
+{
+  "entities": {
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized admin account with dashboard privileges.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "minLength": 5,
+          "maxLength": 160
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "role": {
+          "type": "string",
+          "enum": ["super_admin", "admin", "staff"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "displayName", "role", "createdAt"]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Catalog product item managed by admins and displayed in storefront.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "category": {
+          "type": "string",
+          "enum": ["honey", "oils", "seeds", "spices", "snacks"]
+        },
+        "diet": {
+          "type": "string",
+          "enum": ["organic", "sugar-free", "raw"]
+        },
+        "price": {
+          "type": "number"
+        },
+        "stock": {
+          "type": "number"
+        },
+        "rating": {
+          "type": "number"
+        },
+        "reviewsCount": {
+          "type": "number"
+        },
+        "inStock": {
+          "type": "boolean"
+        },
+        "img": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "nameBn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "nameEn": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "weightBn": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "weightEn": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "badgeBn": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "badgeEn": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "descBn": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "descEn": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "nutritionBn": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "nutritionEn": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "category",
+        "diet",
+        "price",
+        "stock",
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "img",
+        "nameBn",
+        "nameEn",
+        "weightBn",
+        "weightEn",
+        "badgeBn",
+        "badgeEn",
+        "descBn",
+        "descEn",
+        "nutritionBn",
+        "nutritionEn",
+        "updatedAt"
+      ]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer online order containing delivery details and line items.",
+      "type": "object",
+      "properties": {
+        "orderId": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "userId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "customerName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "phone": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 32
+        },
+        "address": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 400
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "paymentMethod": {
+          "type": "string",
+          "enum": ["cod", "bkash", "card"]
+        },
+        "paymentStatus": {
+          "type": "string",
+          "enum": ["unpaid", "paid", "refunded"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["pending", "confirmed", "packing", "shipped", "delivered", "cancelled"]
+        },
+        "subtotal": {
+          "type": "number"
+        },
+        "deliveryFee": {
+          "type": "number"
+        },
+        "total": {
+          "type": "number"
+        },
+        "itemCount": {
+          "type": "number"
+        },
+        "items": {
+          "type": "array"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "orderId",
+        "customerName",
+        "phone",
+        "address",
+        "note",
+        "paymentMethod",
+        "paymentStatus",
+        "status",
+        "subtotal",
+        "deliveryFee",
+        "total",
+        "itemCount",
+        "items",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "StoreSettings": {
+      "title": "StoreSettings",
+      "description": "Global storefront delivery, contact, and payment configuration.",
+      "type": "object",
+      "properties": {
+        "deliveryFee": {
+          "type": "number"
+        },
+        "freeDeliveryThreshold": {
+          "type": "number"
+        },
+        "contactPhone": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 40
+        },
+        "storeHoursBn": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "storeHoursEn": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "codEnabled": {
+          "type": "boolean"
+        },
+        "bkashEnabled": {
+          "type": "boolean"
+        },
+        "cardEnabled": {
+          "type": "boolean"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "deliveryFee",
+        "freeDeliveryThreshold",
+        "contactPhone",
+        "storeHoursBn",
+        "storeHoursEn",
+        "codEnabled",
+        "bkashEnabled",
+        "cardEnabled",
+        "updatedAt"
+      ]
+    },
+    "OrderTracking": {
+      "title": "OrderTracking",
+      "description": "PII-free order status mirror allowing exact Order ID lookup without listing orders.",
+      "type": "object",
+      "properties": {
+        "orderId": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["pending", "confirmed", "packing", "shipped", "delivered", "cancelled"]
+        },
+        "paymentStatus": {
+          "type": "string",
+          "enum": ["unpaid", "paid", "refunded"]
+        },
+        "paymentMethod": {
+          "type": "string",
+          "enum": ["cod", "bkash", "card"]
+        },
+        "total": {
+          "type": "number"
+        },
+        "itemCount": {
+          "type": "number"
+        },
+        "phoneLast4": {
+          "type": "string",
+          "maxLength": 4
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "orderId",
+        "status",
+        "paymentStatus",
+        "paymentMethod",
+        "total",
+        "itemCount",
+        "phoneLast4",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SupportTicket": {
+      "title": "SupportTicket",
+      "description": "Escalated customer support ticket submitted from the auto-reply chatbot.",
+      "type": "object",
+      "properties": {
+        "ticketId": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "customerName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "phone": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 32
+        },
+        "orderId": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "subject": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180
+        },
+        "message": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "transcript": {
+          "type": "string",
+          "maxLength": 4000
+        },
+        "status": {
+          "type": "string",
+          "enum": ["open", "in_progress", "resolved"]
+        },
+        "adminNote": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "lang": {
+          "type": "string",
+          "enum": ["bn", "en"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ticketId",
+        "customerName",
+        "phone",
+        "orderId",
+        "subject",
+        "message",
+        "transcript",
+        "status",
+        "adminNote",
+        "lang",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SiteContent": {
+      "title": "SiteContent",
+      "description": "Website branding, announcement banner, hero section, footer text, chatbot toggle, and maintenance mode controlled from Admin Panel.",
+      "type": "object",
+      "properties": {
+        "brandNameBn": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "brandNameEn": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "brandTaglineBn": { "type": "string", "maxLength": 120 },
+        "brandTaglineEn": { "type": "string", "maxLength": 120 },
+        "announcementEnabled": { "type": "boolean" },
+        "announcementBn": { "type": "string", "maxLength": 200 },
+        "announcementEn": { "type": "string", "maxLength": 200 },
+        "heroBadgeBn": { "type": "string", "maxLength": 100 },
+        "heroBadgeEn": { "type": "string", "maxLength": 100 },
+        "heroTitleBn": { "type": "string", "maxLength": 180 },
+        "heroTitleEn": { "type": "string", "maxLength": 180 },
+        "heroSubtitleBn": { "type": "string", "maxLength": 400 },
+        "heroSubtitleEn": { "type": "string", "maxLength": 400 },
+        "heroCtaPrimaryBn": { "type": "string", "maxLength": 60 },
+        "heroCtaPrimaryEn": { "type": "string", "maxLength": 60 },
+        "heroCtaSecondaryBn": { "type": "string", "maxLength": 60 },
+        "heroCtaSecondaryEn": { "type": "string", "maxLength": 60 },
+        "heroImage": { "type": "string", "maxLength": 1000 },
+        "trust1Bn": { "type": "string", "maxLength": 80 },
+        "trust1En": { "type": "string", "maxLength": 80 },
+        "trust2Bn": { "type": "string", "maxLength": 80 },
+        "trust2En": { "type": "string", "maxLength": 80 },
+        "trust3Bn": { "type": "string", "maxLength": 80 },
+        "trust3En": { "type": "string", "maxLength": 80 },
+        "footerAboutBn": { "type": "string", "maxLength": 350 },
+        "footerAboutEn": { "type": "string", "maxLength": 350 },
+        "chatbotEnabled": { "type": "boolean" },
+        "maintenanceMode": { "type": "boolean" },
+        "maintenanceMessageBn": { "type": "string", "maxLength": 350 },
+        "maintenanceMessageEn": { "type": "string", "maxLength": 350 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "brandNameBn",
+        "brandNameEn",
+        "brandTaglineBn",
+        "brandTaglineEn",
+        "announcementEnabled",
+        "announcementBn",
+        "announcementEn",
+        "heroBadgeBn",
+        "heroBadgeEn",
+        "heroTitleBn",
+        "heroTitleEn",
+        "heroSubtitleBn",
+        "heroSubtitleEn",
+        "heroCtaPrimaryBn",
+        "heroCtaPrimaryEn",
+        "heroCtaSecondaryBn",
+        "heroCtaSecondaryEn",
+        "heroImage",
+        "trust1Bn",
+        "trust1En",
+        "trust2Bn",
+        "trust2En",
+        "trust3Bn",
+        "trust3En",
+        "footerAboutBn",
+        "footerAboutEn",
+        "chatbotEnabled",
+        "maintenanceMode",
+        "maintenanceMessageBn",
+        "maintenanceMessageEn",
+        "updatedAt"
+      ]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Customer account profile stored privately per authenticated Firebase user.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "email": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "phone": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "address": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "provider": {
+          "type": "string",
+          "enum": ["google", "facebook", "email", "phone"]
+        },
+        "emailVerified": { "type": "boolean" },
+        "phoneVerified": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "email",
+        "phone",
+        "address",
+        "provider",
+        "emailVerified",
+        "phoneVerified",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Authorized admin records managed by super admin."
+    },
+    "/users/{uid}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private customer profile documents readable and editable only by the owning user (or admins for support)."
+    },
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Publicly readable catalog products managed exclusively by admins."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Customer orders (PII isolated: public create with strict validation, read/update/delete admin-only or owning user read)."
+    },
+    "/orderTracking/{orderId}": {
+      "schema": { "$ref": "#/entities/OrderTracking" },
+      "description": "PII-free order status lookup by exact ID (no list access)."
+    },
+    "/supportTickets/{ticketId}": {
+      "schema": { "$ref": "#/entities/SupportTicket" },
+      "description": "Customer representative handoff tickets (public create with strict validation, read/update/delete admin-only)."
+    },
+    "/storeSettings/{settingId}": {
+      "schema": { "$ref": "#/entities/StoreSettings" },
+      "description": "Storefront delivery fee, hours, contact, and payment toggles."
+    },
+    "/siteContent/{docId}": {
+      "schema": { "$ref": "#/entities/SiteContent" },
+      "description": "Publicly readable website content, branding, announcement bar, hero section, and maintenance mode."
+    }
+  }
+}

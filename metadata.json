@@ -1,0 +1,6 @@
+{
+  "name": "Prakrity Pantry",
+  "description": "Bilingual organic pantry storefront featuring raw Sundarbans honey, cold-pressed oils, superfood seeds, and heirloom spices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

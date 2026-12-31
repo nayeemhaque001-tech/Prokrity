@@ -1,0 +1,850 @@
+<!DOCTYPE html><html lang="bn"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>পণ্য সার্চ ও ফিল্টার — প্রকৃতি প্যান্ট্রি | Prakrity Pantry</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="bb3b4426d6f4af04===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#E07A5F',
+        'success': '#2D6A48',
+        'on-success': '#FFFFFF',
+        'light-primary': '#003820',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F5132',
+        'light-on-primary-container': '#84C39B',
+        'light-secondary': '#9A442D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FC9174',
+        'light-on-secondary-container': '#742814',
+        'light-tertiary': '#551E22',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF5',
+        'light-on-background': '#191C1A',
+        'light-surface': '#F8FAF5',
+        'light-surface-dim': '#D8DBD6',
+        'light-surface-bright': '#F8FAF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4EF',
+        'light-surface-container': '#ECEFE9',
+        'light-surface-container-high': '#E7E9E4',
+        'light-surface-container-highest': '#E1E3DE',
+        'light-on-surface': '#191C1A',
+        'light-surface-variant': '#DCE5DB',
+        'light-on-surface-variant': '#404942',
+        'light-outline': '#707971',
+        'light-outline-variant': '#C0C9C0',
+        'light-inverse-surface': '#2E312E',
+        'light-inverse-on-surface': '#EFF1EC',
+        'light-inverse-primary': '#95D4AC',
+        'dark-primary': '#95D4AC',
+        'dark-on-primary': '#003920',
+        'dark-primary-container': '#0F5132',
+        'dark-on-primary-container': '#84C39B',
+        'dark-secondary': '#FFB4A1',
+        'dark-on-secondary': '#5D1805',
+        'dark-secondary-container': '#7F301B',
+        'dark-on-secondary-container': '#FFA087',
+        'dark-tertiary': '#FFB3B4',
+        'dark-on-tertiary': '#551E22',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111411',
+        'dark-on-background': '#E1E3DE',
+        'dark-surface': '#111411',
+        'dark-surface-dim': '#111411',
+        'dark-surface-bright': '#373A37',
+        'dark-surface-container-lowest': '#0C0F0C',
+        'dark-surface-container-low': '#191C1A',
+        'dark-surface-container': '#1D201D',
+        'dark-surface-container-high': '#272B28',
+        'dark-surface-container-highest': '#323632',
+        'dark-on-surface': '#E1E3DE',
+        'dark-surface-variant': '#404942',
+        'dark-on-surface-variant': '#C0C9C0',
+        'dark-outline': '#8A938B',
+        'dark-outline-variant': '#404942',
+        'dark-inverse-surface': '#E1E3DE',
+        'dark-inverse-on-surface': '#2E312E',
+        'dark-inverse-primary': '#2D6A48',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Afacad Flux"', 'sans-serif'],
+        'headline': ['"Afacad Flux"', 'sans-serif'],
+        'title': ['"Noto Sans Bengali"', 'sans-serif'],
+        'body': ['"Noto Sans Bengali"', 'sans-serif'],
+        'label': ['"Noto Sans Bengali"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Sticky Header (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <!-- Brand Mark -->
+        <a href="../homepage/Homepage.html" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">eco</span>
+          </span>
+          <div class="flex flex-col">
+            <span id="brand-name" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface leading-none">প্রকৃতি প্যান্ট্রি</span>
+            <span id="brand-tagline" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">খাঁটি ও স্বাস্থ্যকর খাবার</span>
+          </div>
+        </a>
+
+        <!-- Searchbar (from Component Kit: searchbar-standard) -->
+        <form id="header-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="order-3 lg:order-2 relative flex items-center w-full lg:max-w-md rounded-full bg-light-surface-container-low border border-light-outline-variant focus-within:border-light-primary focus-within:bg-light-surface-container-lowest transition-colors duration-state-change ease-state-change">
+          <input id="search-input" type="search" aria-label="Search healthy ingredients" placeholder="মধু, চিয়া সিড, সরিষার তেল খুঁজুন..." class="w-full bg-transparent border-none pl-gutter-lg pr-12 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+          <button type="submit" aria-label="Submit search" class="absolute right-2 inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md">search</span>
+          </button>
+        </form>
+
+        <!-- Global Actions: Bilingual Toggle + Cart Trigger -->
+        <div class="order-2 lg:order-3 flex items-center gap-gutter-sm shrink-0">
+          <div class="inline-flex items-center p-1 rounded-full bg-light-surface-container-low border border-light-outline-variant" role="group" aria-label="Language switcher">
+            <button id="lang-bn-btn" type="button" onclick="setLanguage(&#39;bn&#39;)" class="px-3 py-1.5 rounded-full font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change">
+              বাংলা
+            </button>
+            <button id="lang-en-btn" type="button" onclick="setLanguage(&#39;en&#39;)" class="px-3 py-1.5 rounded-full font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+              EN
+            </button>
+          </div>
+
+          <button id="open-cart-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="openCart()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+            <span id="cart-btn-label" data-design-text-token="label-lg">কার্ট</span>
+            <span id="cart-count-badge" class="inline-flex items-center justify-center min-w-6 h-6 px-1.5 rounded-full bg-light-secondary text-light-on-secondary font-mono text-label-md tabular-nums">2</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Search & Filter Workspace -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-page-margin py-gutter-lg lg:py-gutter-xl flex flex-col gap-gutter-lg">
+
+      <!-- Page Header + Breadcrumb -->
+      <div class="flex flex-col gap-gutter-xs">
+        <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs font-label text-label-md text-light-on-surface-variant">
+          <a href="../homepage/Homepage.html" id="bc-home" class="hover:text-light-primary transition-colors">হোম</a>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span>
+          <span id="bc-current" class="text-light-on-surface">সার্চ ও ফিল্টার</span>
+        </nav>
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md pt-gutter-xs">
+          <div>
+            <h1 id="page-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">
+              স্বাস্থ্যকর উপাদান খুঁজুন
+            </h1>
+            <p id="results-subtitle" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant tabular-nums">
+              ৮টি পণ্যের মধ্যে ৮টি দেখানো হচ্ছে
+            </p>
+          </div>
+
+          <!-- Sort & Mobile Filter Toggle -->
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" onclick="toggleMobileFilters()" class="lg:hidden inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-md text-light-on-surface">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+              <span id="mobile-filter-btn-label">ফিল্টার</span>
+            </button>
+
+            <label for="sort-select" id="sort-label" class="font-label text-label-md text-light-on-surface-variant">সাজান:</label>
+            <select id="sort-select" onchange="applyFilters()" class="rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2 font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              <option value="featured">জনপ্রিয়তা অনুযায়ী</option>
+              <option value="price-asc">দাম: কম থেকে বেশি</option>
+              <option value="price-desc">দাম: বেশি থেকে কম</option>
+              <option value="rating">সেরা রেটিং</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active Filter Chips Strip -->
+      <div id="active-chips-bar" hidden class="flex flex-wrap items-center gap-gutter-sm py-gutter-xs">
+        <span id="active-filters-label" class="font-label text-label-md text-light-on-surface-variant">সক্রিয় ফিল্টার:</span>
+        <div id="active-chips-list" class="flex flex-wrap items-center gap-gutter-xs"></div>
+        <button type="button" onclick="resetAllFilters()" class="font-label text-label-md text-light-secondary hover:underline ml-gutter-xs">
+          <span id="clear-all-label">সব মুছুন</span>
+        </button>
+      </div>
+
+      <!-- Two-Column Sidebar + Results Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Left Filter Sidebar -->
+        <aside id="filter-sidebar" class="hidden lg:flex lg:col-span-3 flex-col gap-gutter-lg rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg">
+          <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+            <h2 id="sidebar-title" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">tune</span>
+              <span id="sidebar-title-text">ফিল্টার সমূহ</span>
+            </h2>
+            <button type="button" onclick="resetAllFilters()" id="sidebar-reset" class="font-label text-label-sm text-light-secondary hover:underline">
+              রিসেট
+            </button>
+          </div>
+
+          <!-- Category Checkboxes -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 id="filter-cat-heading" class="font-label text-label-lg text-light-on-surface">ক্যাটাগরি</h3>
+            <div id="cat-checkboxes" class="flex flex-col gap-gutter-xs"></div>
+          </div>
+
+          <!-- Dietary & Purity Checkboxes -->
+          <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+            <h3 id="filter-diet-heading" class="font-label text-label-lg text-light-on-surface">খাদ্যগুণ ও ধরন</h3>
+            <div id="diet-checkboxes" class="flex flex-col gap-gutter-xs"></div>
+          </div>
+
+          <!-- Price Range Slider -->
+          <div class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+            <div class="flex items-center justify-between">
+              <h3 id="filter-price-heading" class="font-label text-label-lg text-light-on-surface">সর্বোচ্চ দাম</h3>
+              <span id="price-range-val" class="font-mono text-label-lg text-light-primary tabular-nums">৳১,২০০</span>
+            </div>
+            <input id="price-range" type="range" min="200" max="1200" step="50" value="1200" oninput="applyFilters()" class="w-full accent-light-primary cursor-pointer">
+            <div class="flex justify-between font-mono text-label-sm text-light-on-surface-variant tabular-nums">
+              <span id="price-min-lbl">৳২০০</span>
+              <span id="price-max-lbl">৳১,২০০</span>
+            </div>
+          </div>
+
+          <!-- Availability Toggle -->
+          <label class="flex items-center justify-between border-t border-light-outline-variant pt-gutter-md cursor-pointer">
+            <span id="filter-stock-label" class="font-label text-label-md text-light-on-surface">শুধুমাত্র স্টকে আছে</span>
+            <input id="stock-only-chk" type="checkbox" checked onchange="applyFilters()" class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary">
+          </label>
+        </aside>
+
+        <!-- Right Results Grid -->
+        <section class="lg:col-span-9 flex flex-col gap-gutter-lg">
+          <div id="results-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- Populated dynamically by JS -->
+          </div>
+
+          <!-- Empty State -->
+          <div id="empty-state" hidden class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-display-lg text-light-on-surface-variant">search_off</span>
+            <h3 id="empty-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">কোনো পণ্য পাওয়া যায়নি</h3>
+            <p id="empty-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md">
+              আপনার নির্বাচিত ফিল্টার বা সার্চের সাথে কোনো পণ্য মেলেনি। ফিল্টার রিসেট করে আবার চেষ্টা করুন।
+            </p>
+            <button type="button" onclick="resetAllFilters()" class="px-gutter-lg py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+              <span id="empty-cta">সব ফিল্টার মুছুন</span>
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer (Shell Parity) -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant mt-auto">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-start">
+        <div class="flex flex-col gap-gutter-sm">
+          <span id="footer-brand" class="font-title text-title-lg text-light-on-surface">প্রকৃতি প্যান্ট্রি</span>
+          <p id="footer-about" class="font-body text-body-sm text-light-on-surface-variant max-w-xs">
+            স্বাস্থ্যকর জীবনযাত্রার জন্য খাঁটি, ভেজালমুক্ত এবং প্রাকৃতিক খাদ্য উপাদানের নির্ভরযোগ্য অনলাইন স্টোর।
+          </p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span id="footer-cat-title" class="font-label text-label-lg text-light-on-surface">ক্যাটাগরি</span>
+          <a href="../homepage/Homepage.html#catalog" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" id="footer-cat-1">মধু ও মিষ্টি</a>
+          <a href="../homepage/Homepage.html#catalog" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" id="footer-cat-2">খাঁটি তেল ও ঘি</a>
+          <a href="../homepage/Homepage.html#catalog" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary" id="footer-cat-3">বীজ ও শস্য</a>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span id="footer-contact-title" class="font-label text-label-lg text-light-on-surface">যোগাযোগ ও অর্ডার</span>
+          <span class="font-mono text-body-sm text-light-on-surface-variant tabular-nums">+880 1711-004820</span>
+          <span id="footer-hours" class="font-body text-body-sm text-light-on-surface-variant">সকাল ৯টা – রাত ১০টা (প্রতিদিন)</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Slide-over Shopping Cart & Online Order Drawer -->
+    <div id="cart-drawer" hidden class="fixed inset-0 z-50 flex justify-end bg-light-on-surface/50" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+      <div class="w-full max-w-md bg-light-surface-container-lowest h-full flex flex-col border-l border-light-outline-variant shadow-xl">
+        <div class="p-gutter-md border-b border-light-outline-variant flex items-center justify-between">
+          <h2 id="cart-drawer-title" class="font-title text-title-lg text-light-on-surface">আপনার শপিং কার্ট</h2>
+          <button type="button" onclick="closeCart()" aria-label="Close cart" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container border border-light-outline-variant">
+            <span class="material-symbols-outlined text-title-md">close</span>
+          </button>
+        </div>
+
+        <div class="flex-1 overflow-y-auto p-gutter-md flex flex-col gap-gutter-md">
+          <div id="cart-items-list" class="flex flex-col gap-gutter-sm"></div>
+
+          <div class="rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between font-body text-body-md text-light-on-surface-variant">
+              <span id="label-subtotal">উপমোট</span>
+              <span id="cart-subtotal" class="font-mono tabular-nums">৳০</span>
+            </div>
+            <div class="flex items-center justify-between font-body text-body-md text-light-on-surface-variant">
+              <span id="label-delivery">ডেলিভারি চার্জ</span>
+              <span id="cart-delivery" class="font-mono tabular-nums">৳৬০</span>
+            </div>
+            <div class="border-t border-light-outline-variant pt-gutter-xs mt-gutter-xs flex items-center justify-between font-title text-title-md text-light-on-surface">
+              <span id="label-total">সর্বমোট</span>
+              <span id="cart-total" class="font-mono text-light-primary tabular-nums">৳০</span>
+            </div>
+          </div>
+
+          <form id="checkout-form" onsubmit="submitOrder(event)" class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <h3 id="checkout-heading" class="font-title text-title-md text-light-on-surface">অনলাইন অর্ডার তথ্য</h3>
+            <input id="order-name" type="text" required placeholder="আপনার নাম" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            <input id="order-phone" type="tel" required placeholder="মোবাইল নম্বর (যেমন: 017...)" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            <input id="order-address" type="text" required placeholder="ডেলিভারি ঠিকানা" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+            <select id="order-payment" class="w-full rounded-md bg-light-surface-container-low border border-light-outline-variant px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              <option value="cod">ক্যাশ অন ডেলিভারি (Cash on Delivery)</option>
+              <option value="bkash">বিকাশ (bKash)</option>
+              <option value="card">ডেবিট / ক্রেডিট কার্ড</option>
+            </select>
+            <button type="submit" class="w-full mt-gutter-xs inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span id="place-order-label">অর্ডার কনফার্ম করুন</span>
+            </button>
+          </form>
+
+          <div id="order-success" hidden class="rounded-lg bg-light-surface-variant border border-light-primary p-gutter-md flex flex-col items-center text-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-lg text-light-primary">check_circle</span>
+            <h4 id="order-success-title" class="font-title text-title-md text-light-on-surface">অর্ডার সফলভাবে সম্পন্ন হয়েছে!</h4>
+            <p id="order-success-desc" class="font-body text-body-sm text-light-on-surface-variant">শীঘ্রই আমাদের প্রতিনিধি আপনার সাথে যোগাযোগ করবেন।</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="2c61bde83248da86===../../images/prod_honey.jpg|||e688c5c03c93aa4b===../../images/prod_mustard_oil.jpg|||e1f08a33c8b774dd===../../images/prod_chia_seeds.jpg|||b85366e04336243d===../../images/prod_oats.jpg|||9b3ac18fcb3c2d63===../../images/prod_pink_salt.jpg|||92ad5f21d5b64975===../../images/prod_makhana.jpg|||18edbc5d029be054===../../images/prod_ghee.jpg|||17bfeeed4cc883c7===../../images/prod_turmeric.jpg">
+    const PRODUCTS = [
+      { id: 'honey', category: 'honey', diet: 'raw', price: 650, rating: 4.9, inStock: true, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDFbmm90eRWtdgAqjbkNe5ssvnq7CP2gdxxYBbri9a3GnNwb7EQBkzKf2O3fCtxxOnxDAyarg2dMLpoEWToAGSmQ6eC1XiHN4RXnYKQOQQclgnUnrk8E70S3xJUq5B9dDPHncoVUXDEsF-XwRTig-TdOBwKPCqlNlKS6qLEDq0sq2xvibwvLJCM-flDWSn-aHvNYaJyjTa4qbaN4IwMNCyvNyoUTyYGEodGr5ECtomaqutxwg',
+        bn: { name: 'সুন্দরবনের খাঁটি মধু', weight: '৫০০ গ্রাম • র ও আনফিল্টারড', badge: 'অর্গানিক' },
+        en: { name: 'Sundarbans Raw Forest Honey', weight: '500g • Raw & Unfiltered', badge: 'Organic' } },
+      { id: 'mustard-oil', category: 'oils', diet: 'organic', price: 480, rating: 4.8, inStock: true, img: 'https://lh3.googleusercontent.com/aida/ALJJyrDoNBAl007PnaJqNfB9SoqnYXWiKBrRgzfphib-Y_VCxU9aQxamf2PAOZagzNzFOLwTM-IakvsCM-rOS8B2oPqo5r-219E_-yrh776CQpK_PhsvnPza8L_RdwiMI-4XOJQeC5jeyT35GauxJVyZSQimAjCLrJn9FdhYlsnyT7LHfGhGOXh0AAbaF041JdCHzYIlGaZrSn6QOiEvG7Wj96jqqf1H-Wuv1Q43P-EGhvCBiBSBGRL0ua42H5I',
+        bn: { name: 'কাঠের ঘানির সরিষার তেল', weight: '১ লিটার • কোল্ড-প্রেসড', badge: 'বেস্টসেলার' },
+        en: { name: 'Cold-Pressed Mustard Oil', weight: '1 Litre • Wood-Pressed', badge: 'Bestseller' } },
+      { id: 'chia-seeds', category: 'seeds', diet: 'sugar-free', price: 390, rating: 4.9, inStock: true, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBLMlibaX9CLbzAhAoRYZV1WHtNSsHXJfPz43KQgW8CFenZ5R8BKXo32cnRPZA4za1FCKlkZ1jTqpJSqD5MbZOMpn5iSsgQjWg6lhT6tSAhUlStvFNzKk86WOifu32pCVcrrRPAnmrkz8tXfdEL7ivZzqS7KREPMNFitRzKYs0ZtgbrQKd4GUU4RTHCL6gL4vCGXMneqhs-V9xF9mGv9koWlMgD4YM0M_VqSuxX4AriwLIxiG4odkXtQQ',
+        bn: { name: 'অর্গানিক কালো চিয়া সিড', weight: '২৫০ গ্রাম • সুপারফুড', badge: 'সুগার-ফ্রি' },
+        en: { name: 'Organic Black Chia Seeds', weight: '250g • Superfood', badge: 'Sugar-Free' } },
+      { id: 'rolled-oats', category: 'seeds', diet: 'sugar-free', price: 340, rating: 4.7, inStock: true, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCUYrqH5y2kWHqUjIyhicpQiFISJcw8kxs7CnY_gDhK7-gBPkiL6zL8dLAli8uDXWhoOLZn4QpwD_7jh-5xgmwQ07A2ZgCwf5Vsg5nHh5k-rI9J0qw4XFs1eSnf84p4yYCSQ0GWeq-CMmmvkwXL1dL8anVgCo7yQDJ2VLUyV4DZzbhdX7yCnas5e4rkmjKkB_-irAjqg-my_a3zbYDkRAK8JhsRgcQ681zpHEAelM8hIzc',
+        bn: { name: 'রোল্ড হোলগ্রেইন ওটস', weight: '৫০০ গ্রাম • ১০০% হোলগ্রেইন', badge: 'হোলগ্রেইন' },
+        en: { name: 'Organic Rolled Wholegrain Oats', weight: '500g • 100% Wholegrain', badge: 'Wholegrain' } },
+      { id: 'pink-salt', category: 'spices', diet: 'raw', price: 220, rating: 4.8, inStock: true, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCydETe2dYFCsdtXnGbkT6oNuuhiVO3wtWQgVkFpqpTJkrePzbw6PmCdCrUoP2nBwyKAmEKvFxe4N2auZV_gfMV382fhdF4ruTOxUVF3zE-guFb-8i76MM0P7pmTQsveONKlyhkqn1wR4qhleqNGIby9xoXMqScZyu28z0_nM8VYZWIR5a3hYhMmlUDW6YxfPcN2IC18aaEBMQGTJ3kLJhH8Dp5kTRU7nnCpJFx1xRZYsaFfHhQech1',
+        bn: { name: 'হিমালয়ান পিংক সল্ট', weight: '৫০০ গ্রাম • আনরিফাইন্ড', badge: 'খনিজ সমৃদ্ধ' },
+        en: { name: 'Himalayan Pink Salt', weight: '500g • Unrefined', badge: 'Mineral Rich' } },
+      { id: 'makhana', category: 'snacks', diet: 'sugar-free', price: 310, rating: 4.6, inStock: true, img: 'https://lh3.googleusercontent.com/aida/ALJJyrB1PY5z757YNFAi6jk-Hk4ErKuRrexDhRG__V8vEs0PyKqaztCgIsr3EVfICIdNqGkrFRNL6FQqr_SVlk7uBartjJ84X3O53j7lxyseiKzDNkOUUDrFGmp1spevNWwYcpuN4A8vKvseGH1oBbHYS6usQd9hxx3JOfvQ7vFbyjzOM6bfkThwx4fV7kViO1ZX2XNYfuMDWK-t1kkUrwP2u4DMWCDpfyfS0ZhSWRPSqrg1xgALgRb7',
+        bn: { name: 'রোস্টেড হার্ব মাখানা', weight: '১৫০ গ্রাম • কম ক্যালোরি', badge: 'স্বাস্থ্যকর স্ন্যাকস' },
+        en: { name: 'Roasted Herb Makhana', weight: '150g • Low Calorie', badge: 'Healthy Snack' } },
+      { id: 'desi-ghee', category: 'oils', diet: 'organic', price: 980, rating: 5.0, inStock: true, img: 'https://lh3.googleusercontent.com/aida/ALJJyrAKMTbCJQYmbXxwlFeL3n3wu0fC6akMONq7v9q5n5EAniDVcI-_duqvMHBljmzXpcRjtfOk7v3kuLVQ4Y6zcy4qXdm2tAHKQrODiyAHRD6CS3CM1h28Qv2V8GECCc8iYM_ZqUlmMjTBcgNdIGgkERi-sNomrWnmv5-MUnRCons27ICO-e4-A_0-rfhYuyOfvvxyG3zwQnxZl7BGOg33lOxvI7MGrct91RSb_pQzFnbJs3o3',
+        bn: { name: 'খাঁটি গাওয়া ঘি (A2)', weight: '৪০০ গ্রাম • দানাদার ঘি', badge: 'প্রিমিয়াম' },
+        en: { name: 'Grass-Fed Desi Cow Ghee', weight: '400g • Artisanal Bilona', badge: 'Premium' } },
+      { id: 'turmeric', category: 'spices', diet: 'organic', price: 260, rating: 4.8, inStock: true, img: 'https://lh3.googleusercontent.com/aida/ALJJyrBII-AOup66ucNH-9l_wUyMY441wLa4fkoY12hdsr1Lp37F98K7-o0DKxoaj5w7Qi7k5_MhyynJkb6G6JXznTyrmu2hMTvr94ZPmEM6JnvQtq1ttViO0NjqpmCCLtNAyUfO59kSQU2I6isnP3KjKDU7ZTb0bzvk88vYvHZqwV-aQWtx8KAjXlNep0iVOuVDVUtSuZiN6iQdbVn4WvQMKWeodbe4Qnafy5QVz1dj6TPO88nsq04ytw',
+        bn: { name: 'লাকাডং অর্গানিক হলুদ গুঁড়া', weight: '২০০ গ্রাম • উচ্চ কারকিউমিন', badge: 'অর্গানিক' },
+        en: { name: 'Lakadong Organic Turmeric', weight: '200g • High Curcumin', badge: 'Organic' } }
+    ];
+
+    const CAT_OPTIONS = [
+      { id: 'honey', bn: 'মধু ও মিষ্টি', en: 'Honey & Sweeteners' },
+      { id: 'oils', bn: 'খাঁটি তেল ও ঘি', en: 'Oils & Ghee' },
+      { id: 'seeds', bn: 'বীজ ও শস্য', en: 'Seeds & Grains' },
+      { id: 'spices', bn: 'মশলা ও লবণ', en: 'Spices & Salt' },
+      { id: 'snacks', bn: 'স্বাস্থ্যকর স্ন্যাকস', en: 'Healthy Snacks' }
+    ];
+
+    const DIET_OPTIONS = [
+      { id: 'organic', bn: '১০০% অর্গানিক', en: '100% Organic' },
+      { id: 'sugar-free', bn: 'সুগার-ফ্রি', en: 'Sugar-Free' },
+      { id: 'raw', bn: 'আনপ্রসেসড / র', en: 'Raw & Unprocessed' }
+    ];
+
+    const I18N = {
+      bn: {
+        brandName: 'প্রকৃতি প্যান্ট্রি',
+        brandTagline: 'খাঁটি ও স্বাস্থ্যকর খাবার',
+        searchPlaceholder: 'মধু, চিয়া সিড, সরিষার তেল খুঁজুন...',
+        cartLabel: 'কার্ট',
+        bcHome: 'হোম',
+        bcCurrent: 'সার্চ ও ফিল্টার',
+        pageTitle: 'স্বাস্থ্যকর উপাদান খুঁজুন',
+        mobileFilterBtn: 'ফিল্টার',
+        sortLabel: 'সাজান:',
+        sortFeatured: 'জনপ্রিয়তা অনুযায়ী',
+        sortAsc: 'দাম: কম থেকে বেশি',
+        sortDesc: 'দাম: বেশি থেকে কম',
+        sortRating: 'সেরা রেটিং',
+        activeFiltersLabel: 'সক্রিয় ফিল্টার:',
+        clearAll: 'সব মুছুন',
+        sidebarTitle: 'ফিল্টার সমূহ',
+        sidebarReset: 'রিসেট',
+        catHeading: 'ক্যাটাগরি',
+        dietHeading: 'খাদ্যগুণ ও ধরন',
+        priceHeading: 'সর্বোচ্চ দাম',
+        stockLabel: 'শুধুমাত্র স্টকে আছে',
+        emptyTitle: 'কোনো পণ্য পাওয়া যায়নি',
+        emptyDesc: 'আপনার নির্বাচিত ফিল্টার বা সার্চের সাথে কোনো পণ্য মেলেনি। ফিল্টার রিসেট করে আবার চেষ্টা করুন।',
+        emptyCta: 'সব ফিল্টার মুছুন',
+        addToCart: 'কার্টে যোগ করুন',
+        details: 'বিস্তারিত',
+        cartDrawerTitle: 'আপনার শপিং কার্ট',
+        subtotal: 'উপমোট',
+        delivery: 'ডেলিভারি চার্জ',
+        total: 'সর্বমোট',
+        checkoutHeading: 'অনলাইন অর্ডার তথ্য',
+        orderNamePh: 'আপনার নাম',
+        orderPhonePh: 'মোবাইল নম্বর (যেমন: 017...)',
+        orderAddressPh: 'ডেলিভারি ঠিকানা',
+        placeOrder: 'অর্ডার কনফার্ম করুন',
+        orderSuccessTitle: 'অর্ডার সফলভাবে সম্পন্ন হয়েছে!',
+        orderSuccessDesc: 'শীঘ্রই আমাদের প্রতিনিধি আপনার সাথে যোগাযোগ করবেন।',
+        emptyCartMsg: 'আপনার কার্টটি খালি। পণ্য যোগ করুন।',
+        currency: '৳'
+      },
+      en: {
+        brandName: 'Prakrity Pantry',
+        brandTagline: 'Pure & Wholesome Foods',
+        searchPlaceholder: 'Search honey, chia seeds, mustard oil...',
+        cartLabel: 'Cart',
+        bcHome: 'Home',
+        bcCurrent: 'Search & Filter',
+        pageTitle: 'Search Healthy Ingredients',
+        mobileFilterBtn: 'Filters',
+        sortLabel: 'Sort:',
+        sortFeatured: 'Featured',
+        sortAsc: 'Price: Low to High',
+        sortDesc: 'Price: High to Low',
+        sortRating: 'Top Rated',
+        activeFiltersLabel: 'Active Filters:',
+        clearAll: 'Clear All',
+        sidebarTitle: 'Filters',
+        sidebarReset: 'Reset',
+        catHeading: 'Category',
+        dietHeading: 'Dietary & Purity',
+        priceHeading: 'Max Price',
+        stockLabel: 'In Stock Only',
+        emptyTitle: 'No products found',
+        emptyDesc: 'No items match your active search or filters. Reset filters to view all ingredients.',
+        emptyCta: 'Reset All Filters',
+        addToCart: 'Add to Cart',
+        details: 'Details',
+        cartDrawerTitle: 'Your Shopping Cart',
+        subtotal: 'Subtotal',
+        delivery: 'Delivery Fee',
+        total: 'Total',
+        checkoutHeading: 'Online Order Details',
+        orderNamePh: 'Your Full Name',
+        orderPhonePh: 'Phone Number (e.g. 017...)',
+        orderAddressPh: 'Delivery Address',
+        placeOrder: 'Confirm Order',
+        orderSuccessTitle: 'Order Placed Successfully!',
+        orderSuccessDesc: 'Our team will contact you shortly to confirm delivery.',
+        emptyCartMsg: 'Your cart is empty. Add healthy ingredients to get started.',
+        currency: '৳'
+      }
+    };
+
+    let currentLang = 'bn';
+    let selectedCats = new Set();
+    let selectedDiets = new Set();
+    let cart = [
+      { id: 'honey', qty: 1 },
+      { id: 'chia-seeds', qty: 1 }
+    ];
+
+    function formatNum(num) {
+      if (currentLang === 'en') return String(num);
+      const bnDigits = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+      return String(num).replace(/\d/g, d => bnDigits[d]);
+    }
+
+    function toggleMobileFilters() {
+      const sb = document.getElementById('filter-sidebar');
+      sb.classList.toggle('hidden');
+      sb.classList.toggle('flex');
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      const t = I18N[lang];
+
+      const bnBtn = document.getElementById('lang-bn-btn');
+      const enBtn = document.getElementById('lang-en-btn');
+      if (lang === 'bn') {
+        bnBtn.className = 'px-3 py-1.5 rounded-full font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change';
+        enBtn.className = 'px-3 py-1.5 rounded-full font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+      } else {
+        enBtn.className = 'px-3 py-1.5 rounded-full font-label text-label-md bg-light-primary text-light-on-primary transition-colors duration-state-change';
+        bnBtn.className = 'px-3 py-1.5 rounded-full font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change';
+      }
+
+      document.getElementById('brand-name').textContent = t.brandName;
+      document.getElementById('brand-tagline').textContent = t.brandTagline;
+      document.getElementById('search-input').placeholder = t.searchPlaceholder;
+      document.getElementById('cart-btn-label').textContent = t.cartLabel;
+      document.getElementById('bc-home').textContent = t.bcHome;
+      document.getElementById('bc-current').textContent = t.bcCurrent;
+      document.getElementById('page-title').textContent = t.pageTitle;
+      document.getElementById('mobile-filter-btn-label').textContent = t.mobileFilterBtn;
+      document.getElementById('sort-label').textContent = t.sortLabel;
+
+      const sortSel = document.getElementById('sort-select');
+      sortSel.options[0].text = t.sortFeatured;
+      sortSel.options[1].text = t.sortAsc;
+      sortSel.options[2].text = t.sortDesc;
+      sortSel.options[3].text = t.sortRating;
+
+      document.getElementById('active-filters-label').textContent = t.activeFiltersLabel;
+      document.getElementById('clear-all-label').textContent = t.clearAll;
+      document.getElementById('sidebar-title-text').textContent = t.sidebarTitle;
+      document.getElementById('sidebar-reset').textContent = t.sidebarReset;
+      document.getElementById('filter-cat-heading').textContent = t.catHeading;
+      document.getElementById('filter-diet-heading').textContent = t.dietHeading;
+      document.getElementById('filter-price-heading').textContent = t.priceHeading;
+      document.getElementById('filter-stock-label').textContent = t.stockLabel;
+      document.getElementById('price-min-lbl').textContent = t.currency + formatNum(200);
+      document.getElementById('price-max-lbl').textContent = t.currency + formatNum(1200);
+      document.getElementById('empty-title').textContent = t.emptyTitle;
+      document.getElementById('empty-desc').textContent = t.emptyDesc;
+      document.getElementById('empty-cta').textContent = t.emptyCta;
+      document.getElementById('footer-brand').textContent = t.brandName;
+
+      document.getElementById('cart-drawer-title').textContent = t.cartDrawerTitle;
+      document.getElementById('label-subtotal').textContent = t.subtotal;
+      document.getElementById('label-delivery').textContent = t.delivery;
+      document.getElementById('label-total').textContent = t.total;
+      document.getElementById('checkout-heading').textContent = t.checkoutHeading;
+      document.getElementById('order-name').placeholder = t.orderNamePh;
+      document.getElementById('order-phone').placeholder = t.orderPhonePh;
+      document.getElementById('order-address').placeholder = t.orderAddressPh;
+      document.getElementById('place-order-label').textContent = t.placeOrder;
+      document.getElementById('order-success-title').textContent = t.orderSuccessTitle;
+      document.getElementById('order-success-desc').textContent = t.orderSuccessDesc;
+
+      renderSidebarCheckboxes();
+      applyFilters();
+      renderCart();
+    }
+
+    function renderSidebarCheckboxes() {
+      document.getElementById('cat-checkboxes').innerHTML = CAT_OPTIONS.map(c => `
+        <label class="flex items-center gap-gutter-sm cursor-pointer py-0.5">
+          <input type="checkbox" ${selectedCats.has(c.id) ? 'checked' : ''} onchange="toggleCat('${c.id}')" class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary" />
+          <span class="font-body text-body-md text-light-on-surface">${c[currentLang]}</span>
+        </label>
+      `).join('');
+
+      document.getElementById('diet-checkboxes').innerHTML = DIET_OPTIONS.map(d => `
+        <label class="flex items-center gap-gutter-sm cursor-pointer py-0.5">
+          <input type="checkbox" ${selectedDiets.has(d.id) ? 'checked' : ''} onchange="toggleDiet('${d.id}')" class="rounded border-light-outline-variant text-light-primary focus:ring-light-primary" />
+          <span class="font-body text-body-md text-light-on-surface">${d[currentLang]}</span>
+        </label>
+      `).join('');
+    }
+
+    function toggleCat(id) {
+      if (selectedCats.has(id)) selectedCats.delete(id);
+      else selectedCats.add(id);
+      applyFilters();
+    }
+
+    function toggleDiet(id) {
+      if (selectedDiets.has(id)) selectedDiets.delete(id);
+      else selectedDiets.add(id);
+      applyFilters();
+    }
+
+    function resetAllFilters() {
+      selectedCats.clear();
+      selectedDiets.clear();
+      document.getElementById('search-input').value = '';
+      document.getElementById('price-range').value = 1200;
+      document.getElementById('stock-only-chk').checked = true;
+      document.getElementById('sort-select').value = 'featured';
+      renderSidebarCheckboxes();
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const t = I18N[currentLang];
+      const query = document.getElementById('search-input').value.trim().toLowerCase();
+      const maxPrice = Number(document.getElementById('price-range').value);
+      const stockOnly = document.getElementById('stock-only-chk').checked;
+      const sort = document.getElementById('sort-select').value;
+
+      document.getElementById('price-range-val').textContent = t.currency + formatNum(maxPrice);
+
+      // Active chips
+      const chips = [];
+      selectedCats.forEach(cid => {
+        const c = CAT_OPTIONS.find(x => x.id === cid);
+        if (c) chips.push({ label: c[currentLang], onRemove: `toggleCat('${cid}')` });
+      });
+      selectedDiets.forEach(did => {
+        const d = DIET_OPTIONS.find(x => x.id === did);
+        if (d) chips.push({ label: d[currentLang], onRemove: `toggleDiet('${did}')` });
+      });
+      if (maxPrice < 1200) {
+        chips.push({
+          label: (currentLang === 'bn' ? 'সর্বোচ্চ ' : 'Max ') + t.currency + formatNum(maxPrice),
+          onRemove: `document.getElementById('price-range').value=1200;applyFilters()`
+        });
+      }
+
+      const chipsBar = document.getElementById('active-chips-bar');
+      if (chips.length > 0) {
+        chipsBar.hidden = false;
+        document.getElementById('active-chips-list').innerHTML = chips.map(ch => `
+          <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-gutter-xs pl-gutter-md pr-2 py-1 rounded-full bg-light-surface-variant text-light-on-surface font-label text-label-md">
+            <span>${ch.label}</span>
+            <button type="button" onclick="${ch.onRemove}" aria-label="Remove ${ch.label}" class="inline-flex items-center justify-center w-5 h-5 rounded-full hover:bg-light-surface-container-high text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-body-sm">close</span>
+            </button>
+          </span>
+        `).join('');
+      } else {
+        chipsBar.hidden = true;
+      }
+
+      let filtered = PRODUCTS.filter(p => {
+        const matchCat = selectedCats.size === 0 || selectedCats.has(p.category);
+        const matchDiet = selectedDiets.size === 0 || selectedDiets.has(p.diet);
+        const matchPrice = p.price <= maxPrice;
+        const matchStock = !stockOnly || p.inStock;
+        const text = (p.bn.name + ' ' + p.en.name).toLowerCase();
+        const matchQuery = !query || text.includes(query);
+        return matchCat && matchDiet && matchPrice && matchStock && matchQuery;
+      });
+
+      if (sort === 'price-asc') filtered.sort((a, b) => a.price - b.price);
+      if (sort === 'price-desc') filtered.sort((a, b) => b.price - a.price);
+      if (sort === 'rating') filtered.sort((a, b) => b.rating - a.rating);
+
+      document.getElementById('results-subtitle').textContent = currentLang === 'bn'
+        ? `${formatNum(PRODUCTS.length)}টি পণ্যের মধ্যে ${formatNum(filtered.length)}টি দেখানো হচ্ছে`
+        : `Showing ${filtered.length} of ${PRODUCTS.length} products`;
+
+      const grid = document.getElementById('results-grid');
+      const empty = document.getElementById('empty-state');
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        empty.hidden = false;
+        return;
+      }
+
+      empty.hidden = true;
+      grid.innerHTML = filtered.map(p => {
+        const info = p[currentLang];
+        return `
+          <article
+            data-component-id="card-action"
+            data-component-type="card"
+            data-component-variant="action"
+            class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col justify-between hover:border-light-primary transition-colors duration-state-change"
+          >
+            <div>
+              <a href="../product-detail/ProductDetail.html" class="block relative bg-light-surface-container-low">
+                <img src="${p.img}" alt="${info.name}" class="w-full h-48 object-cover" />
+                <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-sm">
+                  ${info.badge}
+                </span>
+              </a>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <a href="../product-detail/ProductDetail.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary">
+                  ${info.name}
+                </a>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">${info.weight}</p>
+                <div class="pt-1 flex items-baseline justify-between">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">${t.currency}${formatNum(p.price)}</span>
+                  <span class="inline-flex items-center gap-0.5 font-mono text-label-md text-light-secondary tabular-nums">
+                    <span class="material-symbols-outlined text-body-md" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">star</span>
+                    ${formatNum(p.rating)}
+                  </span>
+                </div>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md">
+              <button
+                type="button"
+                onclick="addToCart('${p.id}')"
+                class="w-full inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change"
+              >
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-lg">${t.addToCart}</span>
+              </button>
+            </footer>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function addToCart(id) {
+      const existing = cart.find(item => item.id === id);
+      if (existing) existing.qty += 1;
+      else cart.push({ id, qty: 1 });
+      renderCart();
+    }
+
+    function updateCartQty(id, delta) {
+      const item = cart.find(i => i.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) cart = cart.filter(i => i.id !== id);
+      renderCart();
+    }
+
+    function renderCart() {
+      const t = I18N[currentLang];
+      const totalItems = cart.reduce((sum, i) => sum + i.qty, 0);
+      document.getElementById('cart-count-badge').textContent = formatNum(totalItems);
+
+      const list = document.getElementById('cart-items-list');
+      if (cart.length === 0) {
+        list.innerHTML = `<p class="font-body text-body-md text-light-on-surface-variant py-gutter-md text-center">${t.emptyCartMsg}</p>`;
+        document.getElementById('cart-subtotal').textContent = t.currency + formatNum(0);
+        document.getElementById('cart-delivery').textContent = t.currency + formatNum(0);
+        document.getElementById('cart-total').textContent = t.currency + formatNum(0);
+        return;
+      }
+
+      let subtotal = 0;
+      list.innerHTML = cart.map(entry => {
+        const p = PRODUCTS.find(item => item.id === entry.id);
+        if (!p) return '';
+        const info = p[currentLang];
+        subtotal += p.price * entry.qty;
+        return `
+          <div class="flex items-center gap-gutter-sm p-gutter-sm rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+            <img src="${p.img}" alt="${info.name}" class="w-14 h-14 rounded-md object-cover shrink-0" />
+            <div class="flex-1 min-w-0">
+              <p class="font-title text-label-lg text-light-on-surface truncate">${info.name}</p>
+              <p class="font-mono text-label-md text-light-primary tabular-nums">${t.currency}${formatNum(p.price)}</p>
+            </div>
+            <div class="flex items-center gap-1">
+              <button type="button" onclick="updateCartQty('${p.id}', -1)" aria-label="Decrease quantity" class="w-7 h-7 rounded-full bg-light-surface-container-lowest border border-light-outline-variant inline-flex items-center justify-center text-light-on-surface">
+                <span class="material-symbols-outlined text-body-md">remove</span>
+              </button>
+              <span class="w-6 text-center font-mono text-label-md tabular-nums">${formatNum(entry.qty)}</span>
+              <button type="button" onclick="updateCartQty('${p.id}', 1)" aria-label="Increase quantity" class="w-7 h-7 rounded-full bg-light-surface-container-lowest border border-light-outline-variant inline-flex items-center justify-center text-light-on-surface">
+                <span class="material-symbols-outlined text-body-md">add</span>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const delivery = 60;
+      document.getElementById('cart-subtotal').textContent = t.currency + formatNum(subtotal);
+      document.getElementById('cart-delivery').textContent = t.currency + formatNum(delivery);
+      document.getElementById('cart-total').textContent = t.currency + formatNum(subtotal + delivery);
+    }
+
+    function openCart() {
+      document.getElementById('order-success').hidden = true;
+      document.getElementById('cart-drawer').hidden = false;
+    }
+
+    function closeCart() {
+      document.getElementById('cart-drawer').hidden = true;
+    }
+
+    function submitOrder(e) {
+      e.preventDefault();
+      if (cart.length === 0) return;
+      cart = [];
+      renderCart();
+      document.getElementById('checkout-form').reset();
+      document.getElementById('order-success').hidden = false;
+    }
+
+    document.getElementById('search-input').addEventListener('input', applyFilters);
+    document.getElementById('header-search-form').addEventListener('submit', e => {
+      e.preventDefault();
+      applyFilters();
+    });
+
+    setLanguage('bn');
+  </script>
+
+
+</body></html>
